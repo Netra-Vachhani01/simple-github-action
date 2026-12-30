@@ -1,11 +1,8 @@
 name: Validate file
-
 on: push
-
 jobs:
   Validate-file:
     runs-on: ubuntu-latest
-
     steps:
       - name: get-repo-code
         uses: actions/checkout@v4
